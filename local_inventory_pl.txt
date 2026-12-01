@@ -517,7 +517,6 @@ Wadowice1	5629	in_stock	2391.00 PLN
 Wadowice1	5633	in_stock	6908.00 PLN
 Wadowice1	5639	in_stock	2391.00 PLN
 Wadowice1	5652	in_stock	228.00 PLN
-Wadowice1	5663	in_stock	380.00 PLN
 Wadowice1	5667	in_stock	1215.00 PLN
 Wadowice1	5668	in_stock	1139.00 PLN
 Wadowice1	5680	in_stock	1560.00 PLN
@@ -622,7 +621,6 @@ Wadowice1	6400	in_stock	1794.00 PLN
 Wadowice1	6424	in_stock	2613.00 PLN
 Wadowice1	6463	in_stock	2184.00 PLN
 Wadowice1	6484	in_stock	1560.00 PLN
-Wadowice1	6499	in_stock	9868.00 PLN
 Wadowice1	6591	in_stock	4782.00 PLN
 Wadowice1	6594	in_stock	835.00 PLN
 Wadowice1	6600	in_stock	2364.00 PLN
@@ -784,7 +782,6 @@ Wadowice1	7985	in_stock	3588.00 PLN
 Wadowice1	7992	in_stock	1632.00 PLN
 Wadowice1	7998	in_stock	624.00 PLN
 Wadowice1	7999	in_stock	2340.00 PLN
-Wadowice1	8001	in_stock	1482.00 PLN
 Wadowice1	8002	in_stock	585.00 PLN
 Wadowice1	8004	in_stock	911.00 PLN
 Wadowice1	8005	in_stock	1974.00 PLN
@@ -969,7 +966,6 @@ Wadowice1	9047	in_stock	2145.00 PLN
 Wadowice1	9048	in_stock	2333.00 PLN
 Wadowice1	9049	in_stock	6422.00 PLN
 Wadowice1	9073	in_stock	1326.00 PLN
-Wadowice1	9075	in_stock	773.00 PLN
 Wadowice1	9090	in_stock	14043.00 PLN
 Wadowice1	9091	in_stock	11917.00 PLN
 Wadowice1	9096	in_stock	1950.00 PLN
@@ -1018,7 +1014,6 @@ Wadowice1	9289	in_stock	351.00 PLN
 Wadowice1	9293	in_stock	234.00 PLN
 Wadowice1	9294	in_stock	234.00 PLN
 Wadowice1	9297	in_stock	258.00 PLN
-Wadowice1	9300	in_stock	468.00 PLN
 Wadowice1	9303	in_stock	234.00 PLN
 Wadowice1	9306	in_stock	273.00 PLN
 Wadowice1	9307	in_stock	195.00 PLN
@@ -1091,7 +1086,6 @@ Wadowice1	9550	in_stock	304.00 PLN
 Wadowice1	9554	in_stock	2847.00 PLN
 Wadowice1	9556	in_stock	601.00 PLN
 Wadowice1	9559	in_stock	601.00 PLN
-Wadowice1	9560	in_stock	858.00 PLN
 Wadowice1	9562	in_stock	684.00 PLN
 Wadowice1	9569	in_stock	858.00 PLN
 Wadowice1	9570	in_stock	858.00 PLN
@@ -6707,7 +6701,6 @@ Wadowice1	15964	in_stock	2316.00 PLN
 Wadowice1	15965	in_stock	858.00 PLN
 Wadowice1	15968	in_stock	13587.00 PLN
 Wadowice1	15969	in_stock	11234.00 PLN
-Wadowice1	15973	in_stock	5162.00 PLN
 Wadowice1	15976	in_stock	4992.00 PLN
 Wadowice1	15977	in_stock	5538.00 PLN
 Wadowice1	15994	in_stock	2418.00 PLN
@@ -6742,14 +6735,12 @@ Wadowice1	16103	in_stock	338.00 PLN
 Wadowice1	16104	in_stock	897.00 PLN
 Wadowice1	16109	in_stock	548.00 PLN
 Wadowice1	16117	in_stock	1209.00 PLN
-Wadowice1	16121	in_stock	380.00 PLN
 Wadowice1	16122	in_stock	1898.00 PLN
 Wadowice1	16123	in_stock	380.00 PLN
 Wadowice1	16136	in_stock	3354.00 PLN
 Wadowice1	16140	in_stock	1950.00 PLN
 Wadowice1	16141	in_stock	1599.00 PLN
 Wadowice1	16142	in_stock	1677.00 PLN
-Wadowice1	16143	in_stock	975.00 PLN
 Wadowice1	16144	in_stock	1755.00 PLN
 Wadowice1	16145	in_stock	2184.00 PLN
 Wadowice1	16146	in_stock	2262.00 PLN
@@ -7466,7 +7457,6 @@ Wadowice1	17495	in_stock	1215.00 PLN
 Wadowice1	17496	in_stock	2808.00 PLN
 Wadowice1	17502	in_stock	684.00 PLN
 Wadowice1	17503	in_stock	684.00 PLN
-Wadowice1	17505	in_stock	570.00 PLN
 Wadowice1	17512	in_stock	266.00 PLN
 Wadowice1	17514	in_stock	156.00 PLN
 Wadowice1	17516	in_stock	380.00 PLN
@@ -8575,7 +8565,6 @@ Wadowice1	19600	in_stock	4524.00 PLN
 Wadowice1	19607	in_stock	2028.00 PLN
 Wadowice1	19608	in_stock	760.00 PLN
 Wadowice1	19609	in_stock	1872.00 PLN
-Wadowice1	19611	in_stock	858.00 PLN
 Wadowice1	19612	in_stock	1794.00 PLN
 Wadowice1	19613	in_stock	1482.00 PLN
 Wadowice1	19615	in_stock	819.00 PLN
@@ -11785,7 +11774,6 @@ Wadowice1	23163	in_stock	1521.00 PLN
 Wadowice1	23169	in_stock	1599.00 PLN
 Wadowice1	23170	in_stock	1638.00 PLN
 Wadowice1	23176	in_stock	3124.00 PLN
-Wadowice1	23177	in_stock	2803.00 PLN
 Wadowice1	23178	in_stock	2803.00 PLN
 Wadowice1	23179	in_stock	3124.00 PLN
 Wadowice1	23182	in_stock	1139.00 PLN
@@ -11827,7 +11815,6 @@ Wadowice1	23277	in_stock	1443.00 PLN
 Wadowice1	23288	in_stock	1248.00 PLN
 Wadowice1	23295	in_stock	819.00 PLN
 Wadowice1	23315	in_stock	3276.00 PLN
-Wadowice1	23317	in_stock	3198.00 PLN
 Wadowice1	23320	in_stock	1599.00 PLN
 Wadowice1	23321	in_stock	897.00 PLN
 Wadowice1	23322	in_stock	897.00 PLN
@@ -11912,7 +11899,6 @@ Wadowice1	23487	in_stock	1248.00 PLN
 Wadowice1	23488	in_stock	1794.00 PLN
 Wadowice1	23489	in_stock	1677.00 PLN
 Wadowice1	23491	in_stock	1139.00 PLN
-Wadowice1	23493	in_stock	1170.00 PLN
 Wadowice1	23495	in_stock	761.00 PLN
 Wadowice1	23496	in_stock	1599.00 PLN
 Wadowice1	23503	in_stock	494.00 PLN
@@ -12214,7 +12200,6 @@ Wadowice1	23896	in_stock	4663.00 PLN
 Wadowice1	23897	in_stock	4663.00 PLN
 Wadowice1	23898	in_stock	1139.00 PLN
 Wadowice1	23903	in_stock	1590.00 PLN
-Wadowice1	23904	in_stock	1170.00 PLN
 Wadowice1	23908	in_stock	1822.00 PLN
 Wadowice1	23912	in_stock	3276.00 PLN
 Wadowice1	23915	in_stock	2613.00 PLN
@@ -13033,7 +13018,6 @@ Wadowice1	25016	in_stock	936.00 PLN
 Wadowice1	25018	in_stock	858.00 PLN
 Wadowice1	25021	in_stock	702.00 PLN
 Wadowice1	25023	in_stock	1053.00 PLN
-Wadowice1	25026	in_stock	4407.00 PLN
 Wadowice1	25031	in_stock	1638.00 PLN
 Wadowice1	25033	in_stock	7172.64 PLN
 Wadowice1	25034	in_stock	4830.00 PLN
@@ -15465,7 +15449,6 @@ Wadowice1	27567	in_stock	273.00 PLN
 Wadowice1	27570	in_stock	1846.00 PLN
 Wadowice1	27571	in_stock	1993.00 PLN
 Wadowice1	27572	in_stock	4651.00 PLN
-Wadowice1	27574	in_stock	1038.00 PLN
 Wadowice1	27575	in_stock	1248.00 PLN
 Wadowice1	27576	in_stock	936.00 PLN
 Wadowice1	27577	in_stock	1482.00 PLN
@@ -15877,7 +15860,6 @@ Wadowice1	28041	in_stock	2028.00 PLN
 Wadowice1	28042	in_stock	3492.00 PLN
 Wadowice1	28043	in_stock	1053.00 PLN
 Wadowice1	28044	in_stock	773.00 PLN
-Wadowice1	28045	in_stock	390.00 PLN
 Wadowice1	28048	in_stock	2043.00 PLN
 Wadowice1	28051	in_stock	2354.00 PLN
 Wadowice1	28052	in_stock	2809.00 PLN
@@ -16015,7 +15997,6 @@ Wadowice1	28235	in_stock	1182.00 PLN
 Wadowice1	28236	in_stock	345.00 PLN
 Wadowice1	28240	in_stock	1521.00 PLN
 Wadowice1	28241	in_stock	1872.00 PLN
-Wadowice1	28243	in_stock	3003.00 PLN
 Wadowice1	28244	in_stock	2613.00 PLN
 Wadowice1	28245	in_stock	2301.00 PLN
 Wadowice1	28247	in_stock	1638.00 PLN
@@ -16031,7 +16012,6 @@ Wadowice1	28257	in_stock	468.00 PLN
 Wadowice1	28259	in_stock	456.00 PLN
 Wadowice1	28261	in_stock	570.00 PLN
 Wadowice1	28265	in_stock	13022.00 PLN
-Wadowice1	28267	in_stock	1131.00 PLN
 Wadowice1	28268	in_stock	342.00 PLN
 Wadowice1	28270	in_stock	608.00 PLN
 Wadowice1	28271	in_stock	1170.00 PLN
@@ -16041,7 +16021,6 @@ Wadowice1	28276	in_stock	975.00 PLN
 Wadowice1	28278	in_stock	1101.00 PLN
 Wadowice1	28280	in_stock	1291.00 PLN
 Wadowice1	28281	in_stock	1215.00 PLN
-Wadowice1	28283	in_stock	585.00 PLN
 Wadowice1	28284	in_stock	1025.00 PLN
 Wadowice1	28288	in_stock	752.00 PLN
 Wadowice1	28289	in_stock	3455.00 PLN
@@ -16064,13 +16043,11 @@ Wadowice1	28315	in_stock	1253.00 PLN
 Wadowice1	28316	in_stock	380.00 PLN
 Wadowice1	28317	in_stock	546.00 PLN
 Wadowice1	28318	in_stock	1139.00 PLN
-Wadowice1	28319	in_stock	561.00 PLN
 Wadowice1	28320	in_stock	1898.00 PLN
 Wadowice1	28321	in_stock	2050.00 PLN
 Wadowice1	28325	in_stock	2145.00 PLN
 Wadowice1	28327	in_stock	3910.00 PLN
 Wadowice1	28328	in_stock	4782.00 PLN
-Wadowice1	28333	in_stock	780.00 PLN
 Wadowice1	28334	in_stock	780.00 PLN
 Wadowice1	28335	in_stock	987.00 PLN
 Wadowice1	28337	in_stock	2028.00 PLN
@@ -17867,7 +17844,6 @@ Wadowice1	30184	in_stock	3492.00 PLN
 Wadowice1	30186	in_stock	4858.00 PLN
 Wadowice1	30187	in_stock	2418.00 PLN
 Wadowice1	30188	in_stock	9488.00 PLN
-Wadowice1	30189	in_stock	1833.00 PLN
 Wadowice1	30190	in_stock	1560.00 PLN
 Wadowice1	30191	in_stock	1521.00 PLN
 Wadowice1	30192	in_stock	1404.00 PLN
@@ -17934,7 +17910,6 @@ Wadowice1	30263	in_stock	1365.00 PLN
 Wadowice1	30264	in_stock	3588.00 PLN
 Wadowice1	30265	in_stock	1677.00 PLN
 Wadowice1	30266	in_stock	1170.00 PLN
-Wadowice1	30267	in_stock	1794.00 PLN
 Wadowice1	30268	in_stock	585.00 PLN
 Wadowice1	30269	in_stock	702.00 PLN
 Wadowice1	30271	in_stock	546.00 PLN
@@ -17951,13 +17926,11 @@ Wadowice1	30281	in_stock	1326.00 PLN
 Wadowice1	30282	in_stock	1521.00 PLN
 Wadowice1	30283	in_stock	2652.00 PLN
 Wadowice1	30284	in_stock	2652.00 PLN
-Wadowice1	30285	in_stock	1092.00 PLN
 Wadowice1	30286	in_stock	1248.00 PLN
 Wadowice1	30287	in_stock	1974.00 PLN
 Wadowice1	30290	in_stock	3588.00 PLN
 Wadowice1	30292	in_stock	822.00 PLN
 Wadowice1	30293	in_stock	975.00 PLN
-Wadowice1	30294	in_stock	546.00 PLN
 Wadowice1	30295	in_stock	1215.00 PLN
 Wadowice1	30296	in_stock	1248.00 PLN
 Wadowice1	30297	in_stock	585.00 PLN
@@ -17966,9 +17939,7 @@ Wadowice1	30299	in_stock	3744.00 PLN
 Wadowice1	30302	in_stock	2418.00 PLN
 Wadowice1	30304	in_stock	1170.00 PLN
 Wadowice1	30305	in_stock	1521.00 PLN
-Wadowice1	30306	in_stock	1599.00 PLN
 Wadowice1	30307	in_stock	858.00 PLN
-Wadowice1	30308	in_stock	773.00 PLN
 Wadowice1	30310	in_stock	1911.00 PLN
 Wadowice1	30312	in_stock	975.00 PLN
 Wadowice1	30313	in_stock	702.00 PLN
@@ -17985,23 +17956,19 @@ Wadowice1	30323	in_stock	1326.00 PLN
 Wadowice1	30324	in_stock	2106.00 PLN
 Wadowice1	30325	in_stock	2574.00 PLN
 Wadowice1	30326	in_stock	2732.00 PLN
-Wadowice1	30328	in_stock	3101.00 PLN
 Wadowice1	30330	in_stock	2215.00 PLN
 Wadowice1	30331	in_stock	4872.00 PLN
 Wadowice1	30332	in_stock	5389.00 PLN
 Wadowice1	30333	in_stock	2223.00 PLN
 Wadowice1	30334	in_stock	1053.00 PLN
 Wadowice1	30335	in_stock	2184.00 PLN
-Wadowice1	30336	in_stock	156.00 PLN
 Wadowice1	30337	in_stock	773.00 PLN
 Wadowice1	30338	in_stock	1833.00 PLN
 Wadowice1	30339	in_stock	1638.00 PLN
 Wadowice1	30340	in_stock	741.00 PLN
-Wadowice1	30341	in_stock	749.00 PLN
 Wadowice1	30342	in_stock	1950.00 PLN
 Wadowice1	30343	in_stock	1872.00 PLN
 Wadowice1	30344	in_stock	1677.00 PLN
-Wadowice1	30345	in_stock	1911.00 PLN
 Wadowice1	30346	in_stock	1872.00 PLN
 Wadowice1	30347	in_stock	1872.00 PLN
 Wadowice1	30348	in_stock	1521.00 PLN
@@ -18028,3 +17995,23 @@ Wadowice1	30368	in_stock	819.00 PLN
 Wadowice1	30369	in_stock	1365.00 PLN
 Wadowice1	30370	in_stock	1989.00 PLN
 Wadowice1	30371	in_stock	1989.00 PLN
+Wadowice1	30372	in_stock	1092.00 PLN
+Wadowice1	30373	in_stock	1014.00 PLN
+Wadowice1	30374	in_stock	1014.00 PLN
+Wadowice1	30375	in_stock	1014.00 PLN
+Wadowice1	30376	in_stock	741.00 PLN
+Wadowice1	30377	in_stock	2379.00 PLN
+Wadowice1	30378	in_stock	2145.00 PLN
+Wadowice1	30379	in_stock	2340.00 PLN
+Wadowice1	30380	in_stock	2184.00 PLN
+Wadowice1	30381	in_stock	1053.00 PLN
+Wadowice1	30382	in_stock	1131.00 PLN
+Wadowice1	30383	in_stock	1014.00 PLN
+Wadowice1	30384	in_stock	1365.00 PLN
+Wadowice1	30385	in_stock	1014.00 PLN
+Wadowice1	30386	in_stock	1014.00 PLN
+Wadowice1	30387	in_stock	1365.00 PLN
+Wadowice1	30388	in_stock	1014.00 PLN
+Wadowice1	30389	in_stock	1404.00 PLN
+Wadowice1	30390	in_stock	1215.00 PLN
+Wadowice1	30391	in_stock	858.00 PLN
